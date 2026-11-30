@@ -1,0 +1,2 @@
+
+Prediction : inside the web container , localhost is for the web container not db (mysql container) , nothing is listenning to the port 3306 so db time will return an error 503 , /health will return 200 because the app is running but it doesnt query the db 
